@@ -1,8 +1,8 @@
 # Music Analyzer DJ
 
-Última versión: **1.1.4**
+Última versión: **1.1.5**
 
-[Descargar el instalador para Windows 10/11 (64 bits)](https://github.com/djconejoloco/music-analyzer-dj-conejo-descargas/releases/latest/download/Music-Analyzer-DJ-1.1.4-Setup.exe)
+[Descargar el instalador para Windows 10/11 (64 bits)](https://github.com/djconejoloco/music-analyzer-dj-conejo-descargas/releases/latest/download/Music-Analyzer-DJ-1.1.5-Setup.exe)
 
 Desde la 1.0.2 el programa avisa cuando hay una versión nueva y se actualiza solo.
 
